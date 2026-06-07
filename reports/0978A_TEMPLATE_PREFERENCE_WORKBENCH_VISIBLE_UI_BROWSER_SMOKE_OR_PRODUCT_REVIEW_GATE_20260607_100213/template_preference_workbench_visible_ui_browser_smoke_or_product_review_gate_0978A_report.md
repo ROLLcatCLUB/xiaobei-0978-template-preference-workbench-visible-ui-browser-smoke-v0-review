@@ -1,0 +1,3 @@
+# 0978A_TEMPLATE_PREFERENCE_WORKBENCH_VISIBLE_UI_BROWSER_SMOKE_OR_PRODUCT_REVIEW_GATE Report
+
+Status: `GATE_PASS`. Browser/product review. Caveat: `screenshot_captured_but_template_preference_panel_not_visible_in_first_viewport`.

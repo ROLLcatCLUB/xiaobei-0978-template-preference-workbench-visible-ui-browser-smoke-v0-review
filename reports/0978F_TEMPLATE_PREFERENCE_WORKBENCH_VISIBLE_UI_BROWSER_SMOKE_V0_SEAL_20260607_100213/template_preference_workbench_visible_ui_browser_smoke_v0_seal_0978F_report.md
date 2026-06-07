@@ -1,0 +1,3 @@
+# 0978F_TEMPLATE_PREFERENCE_WORKBENCH_VISIBLE_UI_BROWSER_SMOKE_V0_SEAL Report
+
+Status: `SEALED_WITH_PRODUCT_CAVEAT`. Browser/product review. Caveat: `screenshot_captured_but_template_preference_panel_not_visible_in_first_viewport`.

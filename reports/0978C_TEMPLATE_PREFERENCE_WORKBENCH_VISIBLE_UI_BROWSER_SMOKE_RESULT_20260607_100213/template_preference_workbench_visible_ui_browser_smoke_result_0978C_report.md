@@ -1,0 +1,3 @@
+# 0978C_TEMPLATE_PREFERENCE_WORKBENCH_VISIBLE_UI_BROWSER_SMOKE_RESULT Report
+
+Status: `PASS_WITH_FIRST_VIEWPORT_CAVEAT`. Browser/product review. Caveat: `screenshot_captured_but_template_preference_panel_not_visible_in_first_viewport`.

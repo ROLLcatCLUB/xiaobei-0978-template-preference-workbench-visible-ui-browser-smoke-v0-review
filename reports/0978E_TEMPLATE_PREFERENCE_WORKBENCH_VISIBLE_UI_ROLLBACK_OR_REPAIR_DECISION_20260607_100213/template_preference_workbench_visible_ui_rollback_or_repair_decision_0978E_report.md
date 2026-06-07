@@ -1,0 +1,3 @@
+# 0978E_TEMPLATE_PREFERENCE_WORKBENCH_VISIBLE_UI_ROLLBACK_OR_REPAIR_DECISION Report
+
+Status: `REPAIR_RECOMMENDED`. Browser/product review. Caveat: `screenshot_captured_but_template_preference_panel_not_visible_in_first_viewport`.

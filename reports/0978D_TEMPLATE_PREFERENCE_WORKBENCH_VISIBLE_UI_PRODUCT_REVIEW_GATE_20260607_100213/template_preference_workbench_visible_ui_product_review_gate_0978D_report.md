@@ -1,0 +1,3 @@
+# 0978D_TEMPLATE_PREFERENCE_WORKBENCH_VISIBLE_UI_PRODUCT_REVIEW_GATE Report
+
+Status: `HOLD_FOR_PLACEMENT_REPAIR`. Browser/product review. Caveat: `screenshot_captured_but_template_preference_panel_not_visible_in_first_viewport`.
